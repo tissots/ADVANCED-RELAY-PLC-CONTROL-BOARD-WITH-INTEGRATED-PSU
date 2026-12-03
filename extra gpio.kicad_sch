@@ -1,0 +1,13 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "cd459966-f931-46a5-8c22-f1e5b9b5c445")
+	(paper "A5")
+	(title_block
+		(title "auxiliary extra power")
+		(date "2026-09-17")
+		(rev "1")
+	)
+	(lib_symbols)
+)
